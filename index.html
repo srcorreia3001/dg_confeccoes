@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DG Confecções — Esqueleto & Prévia</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- DIV/HEADER: Barra superior fixa com logo textual, navegação e controles da prévia -->
+  <header class="topbar">
+    <div class="container topbar__inner"> <!-- DIV: Container centralizador do cabeçalho -->
+      <a href="#inicio" class="brand">DG <span>Confecções</span></a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#parceiros">Parceiros</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+        <a href="#sobre-nos">Sobre nós</a>
+      </nav>
+
+      <div class="actions"> <!-- DIV: Botões de edição e restauração da prévia -->
+        <button type="button" id="toggleEditBtn" class="btn btn--ghost" aria-pressed="false">
+          Editar prévia
+        </button>
+        <button type="button" id="resetBtn" class="btn btn--ghost">Resetar</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- INÍCIO + CARROSSEL (3 SLIDES) -->
+    <section id="inicio" class="hero">
+      <div class="carousel" data-carousel> <!-- DIV: Moldura principal do carrossel -->
+        <div class="carousel__track" id="carouselTrack"> <!-- DIV: Trilho horizontal que desliza os 3 slides -->
+          <article class="slide is-active" style="--bg: #1f2421;">
+            <div class="container slide__content"> <!-- DIV: Conteúdo textual do slide 1 -->
+              <span class="tag">Slide 1 de 3 • Produção & Private Label</span>
+              <h1 data-editable="hero_title_1">Precisão em cada costura para a sua marca</h1>
+              <p data-editable="hero_sub_1">Corte, modelagem, pilotagem e produção em escala com controle rigoroso de acabamento.</p>
+              <a href="#contato" class="btn btn--primary">Solicitar orçamento</a>
+            </div>
+          </article>
+
+          <article class="slide" style="--bg: #2a241f;">
+            <div class="container slide__content"> <!-- DIV: Conteúdo textual do slide 2 -->
+              <span class="tag">Slide 2 de 3 • Uniformes & Sob Medida</span>
+              <h2 data-editable="hero_title_2">Uniformes corporativos e peças exclusivas</h2>
+              <p data-editable="hero_sub_2">Tecidos selecionados, grade completa e prazos alinhados ao calendário do seu negócio.</p>
+              <a href="#servicos" class="btn btn--primary">Ver serviços</a>
+            </div>
+          </article>
+
+          <article class="slide" style="--bg: #1b2530;">
+            <div class="container slide__content"> <!-- DIV: Conteúdo textual do slide 3 -->
+              <span class="tag">Slide 3 de 3 • Qualidade & Acabamento</span>
+              <h2 data-editable="hero_title_3">Do desenho técnico à entrega final</h2>
+              <p data-editable="hero_sub_3">Acompanhamento de ficha técnica, revisão peça a peça e logística ágil.</p>
+              <a href="#galeria" class="btn btn--primary">Explorar galeria</a>
+            </div>
+          </article>
+        </div>
+
+        <button type="button" class="carousel__btn prev" id="prevSlide" aria-label="Slide anterior">‹</button>
+        <button type="button" class="carousel__btn next" id="nextSlide" aria-label="Próximo slide">›</button>
+
+        <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="Selecionar slide"> <!-- DIV: Indicadores de slide -->
+          <button type="button" class="dot is-active" data-slide="0" aria-label="Slide 1"></button>
+          <button type="button" class="dot" data-slide="1" aria-label="Slide 2"></button>
+          <button type="button" class="dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRÉVIA EDITÁVEL DO CORPO DO SITE -->
+    <section class="preview-banner">
+      <div class="container preview-banner__box"> <!-- DIV: Caixa destacada que sinaliza o estado da prévia editável -->
+        <div> <!-- DIV: Agrupa badge, título e instruções da prévia -->
+          <span class="badge" id="editStatusBadge">Modo visualização</span>
+          <h2 data-editable="body_heading">Prévia editável do corpo da página</h2>
+          <p data-editable="body_intro">
+            Clique em <strong>Editar prévia</strong> no topo para alterar textos diretamente neste esqueleto. Eles ficam salvos no navegador.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="section">
+      <div class="container"> <!-- DIV: Container da seção de serviços -->
+        <h2 class="section__title" data-editable="services_title">Serviços</h2>
+        <div class="grid grid--3"> <!-- DIV: Grade de 3 colunas para os cards de serviço -->
+          <div class="card"> <!-- DIV: Card 1 de serviço -->
+            <h3 data-editable="srv_1_t">Facção & Private Label</h3>
+            <p data-editable="srv_1_d">Produção de coleções para marcas próprias com confidencialidade e padrão de fábrica.</p>
+          </div>
+          <div class="card"> <!-- DIV: Card 2 de serviço -->
+            <h3 data-editable="srv_2_t">Modelagem & Pilotagem</h3>
+            <p data-editable="srv_2_d">Desenvolvimento de moldes, prova de caimento e ajustes antes da tiragem principal.</p>
+          </div>
+          <div class="card"> <!-- DIV: Card 3 de serviço -->
+            <h3 data-editable="srv_3_t">Consertos & Ajustes</h3>
+            <p data-editable="srv_3_d">Reformas técnicas, troca de aviamentos e recuperação de lotes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCEIROS -->
+    <section id="parceiros" class="section section--alt">
+      <div class="container"> <!-- DIV: Container da seção de parceiros -->
+        <h2 class="section__title" data-editable="partners_title">Parceiros</h2>
+        <div class="grid grid--4"> <!-- DIV: Grade de 4 colunas para logos/nomes de parceiros -->
+          <div class="logo-box" data-editable="partner_1">Parceiro 01</div> <!-- DIV: Slot de parceiro 1 -->
+          <div class="logo-box" data-editable="partner_2">Parceiro 02</div> <!-- DIV: Slot de parceiro 2 -->
+          <div class="logo-box" data-editable="partner_3">Parceiro 03</div> <!-- DIV: Slot de parceiro 3 -->
+          <div class="logo-box" data-editable="partner_4">Parceiro 04</div> <!-- DIV: Slot de parceiro 4 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section">
+      <div class="container"> <!-- DIV: Container da seção de galeria -->
+        <h2 class="section__title" data-editable="gallery_title">Galeria</h2>
+        <div class="grid grid--3"> <!-- DIV: Grade de 3 colunas para peças/fotos -->
+          <div class="thumb" data-editable="gal_1">Foto / Peça 01</div> <!-- DIV: Espaço reservado da galeria 1 -->
+          <div class="thumb" data-editable="gal_2">Foto / Peça 02</div> <!-- DIV: Espaço reservado da galeria 2 -->
+          <div class="thumb" data-editable="gal_3">Foto / Peça 03</div> <!-- DIV: Espaço reservado da galeria 3 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre-nos" class="section section--alt">
+      <div class="container"> <!-- DIV: Container institucional sobre a DG Confecções -->
+        <h2 class="section__title" data-editable="about_title">Sobre nós</h2>
+        <p class="lead" data-editable="about_text">
+          A DG Confecções une experiência em costura industrial e atenção artesanal aos detalhes para entregar peças duráveis e bem estruturadas.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container contact"> <!-- DIV: Grade de 2 colunas (informações + formulário) -->
+        <div> <!-- DIV: Coluna de canais diretos de contato -->
+          <h2 class="section__title" data-editable="contact_title">Contato</h2>
+          <p data-editable="contact_info">WhatsApp: (11) 99999-9999 • E-mail: contato@dgconfeccoes.com.br</p>
+        </div>
+        <form class="contact__form" onsubmit="event.preventDefault(); alert('Mensagem simulada no esqueleto!');">
+          <input type="text" placeholder="Seu nome / marca" required />
+          <input type="email" placeholder="Seu e-mail" required />
+          <textarea rows="3" placeholder="Tipo de peça, quantidade e prazo estimado"></textarea>
+          <button type="submit" class="btn btn--primary">Enviar briefing</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner"> <!-- DIV: Rodapé com aviso de edição/status -->
+      <span data-editable="footer_text">© DG Confecções — Esqueleto inicial</span>
+      <span id="toast" class="toast" aria-live="polite"></span>
+    </div>
+  </footer>
+</body>
+</html>
